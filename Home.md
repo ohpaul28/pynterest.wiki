@@ -18,7 +18,7 @@ Pynterest is a clone of Pinterest (who would've known). The app will allow users
 > This section will display routes that will ask the backend database for information that exists on its tables.
 
 
-## [Frontend routes]
+## [Frontend routes](https://github.com/ohpaul28/pynterest/wiki/Frontend-Routes)
 > This section will show the routes users can navigate to
 
 
@@ -26,6 +26,6 @@ Pynterest is a clone of Pinterest (who would've known). The app will allow users
 > This section shows screenshots of how the application was planned to look.
 
 
-## [Redux State]
+## [Redux State](https://github.com/ohpaul28/pynterest/wiki/Redux-State)
 > This section will show the structure and shape of the Redux state.
 
