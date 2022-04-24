@@ -25,7 +25,7 @@
     > DELETE /api/pyns/:id <br/>
 
 ## Boards
-* Any user, signed in or not, can view different boards from other users.
+* Any signed in user can view different boards from other users.
     > GET    /api/boards <br/>
 
     > GET    /api/boards/:id <br/>
@@ -39,7 +39,7 @@
     > DELETE /api/boards/:id <br/>
 
 ## Comments
-* Any user, signed in or not, can see comments but cannot post any and will be prompted to sign in.
+* Any signed in user can see comments but cannot post any and will be prompted to sign in.
 
     > GET    /api/comments/:id <br/>
 
