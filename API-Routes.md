@@ -11,38 +11,39 @@
 
 
 ## Pyns
-* Any user, signed in or not, can view the home page to show photos posted in the app.
-    > GET    /api/photos <br/>
+* Any signed in user can view the home page to show photos posted in the app.
+    > GET    /api/pyns/ <br/>
 
-    > GET    /api/photos/:id <br/>
+    > GET    /api/pyns/:id <br/>
 
-    > POST   /api/photos <br/>
+    > POST   /api/pyns <br/>
 
-    > PUT    /api/photos/:id <br/>
+    > PUT    /api/pyns/:id <br/>
 
-    > DELETE /api/photos/:id <br/>
+    > PUT    /api/pyns/removeFromBoards
+
+    > DELETE /api/pyns/:id <br/>
 
 ## Boards
 * Any user, signed in or not, can view different boards from other users.
-    >GET    /api/boards <br/>
+    > GET    /api/boards <br/>
 
-    >GET    /api/boards/:id <br/>
+    > GET    /api/boards/:id <br/>
 
-    >POST   /api/boards <br/>
+    > POST   /api/boards <br/>
 
-    >PUT    /api/boards/:id <br/>
+    > PUT    /api/boards/:id <br/>
 
-    >DELETE /api/boards/:id <br/>
+    > PUT    /api/boards/:id/addToBoard
+
+    > DELETE /api/boards/:id <br/>
 
 ## Comments
 * Any user, signed in or not, can see comments but cannot post any and will be prompted to sign in.
-    > GET    /api/comments <br/>
 
     > GET    /api/comments/:id <br/>
 
     > POST   /api/comments <br/>
-
-    > PUT    /api/comments <br/>
 
     > DELETE /api/comments/:id <br/>
 
