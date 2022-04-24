@@ -1,1 +1,1 @@
-wip
+Everything on the application will be on one page, what is displayed will be changed by the context provider of 'setSelected.'
