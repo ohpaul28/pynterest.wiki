@@ -6,19 +6,17 @@
 > * I want to do everything a normal user can do.
 
 #### As an unregistered user:
-> * I want to be able to explore Pynterest without having to create an account.
-> * I want to see Boards from other users
-> * I want to see Pyns
+> * I will only have access to the splash page.
 
 #### As a new user:
 > * I want to sign up for Pynterest via a sign-up form.
 
-#### When I'm on the /signup page:
-> * I expect to provide my first name, last name, and email address.
+#### When I open the sign up form:
+> * I expect to provide my first name, last name, password, and email address.
 > * I expect to be redirected to the home page upon successful sign up.
 
 #### When I enter invalid data on the sign-up form:
-> * I want to see why my input failed and I do not want to enter in information again.
+> * I want to see why my input failed.
 
 
 #### As a logged in user:
@@ -38,9 +36,6 @@
 > * I expect to be able to update my Pyns to boards from my profile page.
 > * I expect to be able to delete my Pyns to boards from my profile page.
 
-#### As a logged out user:
-> * I expect to be able to see Pyns.
-
 
 # Boards
 
@@ -50,20 +45,13 @@
 > * I expect to be able to update my Boards from my profile page.
 > * I expect to be able to delete my boards from my profile page.
 
-#### As a logged out user:
-> * I expect to be able to read Boards in the 'explore boards' page.
-
 
 # Comments
 
 #### As a logged in user:
 > * I expect to be able to create Comments in each Pyn.
 > * I expect to be able to read comments in each Pyn.
-> * I expect to be able to update my comments in each Pyn.
 > * I expect to be able to delete my comments in each Pyn.
-
-#### As a logged out user:
-> * I expect to be able to read comments in each Pyn.
 
 
 # Profile Page
